@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+     /* Creates a blue gradient background that goes from left to right. */
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+     /* Centers content both horizontally and vertically. */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.weather-container {
+     /* Semi-transparent black background (opacity 0.3). */
+    background: rgba(0, 0, 0, 0.3);
+    padding: 100px 100px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+
+}
+
+input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 80%;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #ff9800;/* Orange background color. */
+    color: white;
+    cursor: pointer;/* Changes cursor to a pointer on hover. */
+    
+}
+
+button:hover {
+  background: #e68900;  /* Darkens the orange when the user hovers over the button.*/
+} 
+
+#myButton:active{
+    transform: translateY(2px);/* Moves the button slightly downward when clicked.*/
+    box-shadow: none;
+
+}
+#weatherResult {
+    margin-top: 15px;
+    font-size: 1.1em;
+}
